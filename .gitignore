@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+
+# Build output
+/dist
+/build
+/.parcel-cache
+/.vite
+
+# Environment files
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Coverage and caches
+coverage/
+.cache/
+
+# OS files
+Thumbs.db
+
+# Optional local files
+*.local
+
+# Ignore lockfile? (keep if you want deterministic installs)
+# package-lock.json
